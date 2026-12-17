@@ -10,8 +10,8 @@ Each revision changes only the LINE below (and its revision note).
 
 import os
 
-# Revision 2: still obeying Marcus.
-LINE = 'Marcus said "just use a library" in March, and I am simply still obeying Marcus, 61 packages later.'
+# Revision 3: fresh news next week.
+LINE = "The audit found 14 vulnerabilities; this fixes one and adds nine, so next week we'll have fresh news."
 
 
 def main() -> None:
