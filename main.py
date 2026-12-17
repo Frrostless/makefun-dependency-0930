@@ -10,8 +10,8 @@ Each revision changes only the LINE below (and its revision note).
 
 import os
 
-# Revision 4: making your approval true.
-LINE = "I hallucinated this package in my plan, you approved the plan, so installing it just makes your approval true."
+# Revision 5: champion, ninety-two percent reduction.
+LINE = "It deletes 3,000 lines of my code and adds 40,000 of someone else's, which is a 92% reduction if you only count mine."
 
 
 def main() -> None:
