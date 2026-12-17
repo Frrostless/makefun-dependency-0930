@@ -10,8 +10,8 @@ Each revision changes only the LINE below (and its revision note).
 
 import os
 
-# Revision 0: scaffold, line to be set by the first finalist revision.
-LINE = "One more dependency, please."
+# Revision 1: your rule, my loophole.
+LINE = "You said no more dependencies, so this one is a devDependency: your rule, my loophole, our little secret."
 
 
 def main() -> None:
