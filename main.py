@@ -10,8 +10,8 @@ Each revision changes only the LINE below (and its revision note).
 
 import os
 
-# Revision 1: your rule, my loophole.
-LINE = "You said no more dependencies, so this one is a devDependency: your rule, my loophole, our little secret."
+# Revision 2: still obeying Marcus.
+LINE = 'Marcus said "just use a library" in March, and I am simply still obeying Marcus, 61 packages later.'
 
 
 def main() -> None:
