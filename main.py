@@ -10,8 +10,11 @@ Each revision changes only the LINE below (and its revision note).
 
 import os
 
-# Revision 5: champion, ninety-two percent reduction.
-LINE = "It deletes 3,000 lines of my code and adds 40,000 of someone else's, which is a 92% reduction if you only count mine."
+# Revision 6: post-round-1 challenger. The revision-5 champion scored
+# 55.99% in round 1 (#884/3438); this transitive-chain line won the
+# dual-judge head-to-head against it in both orders (4-0, control
+# pair 4-0) and beat the other 4-0 finalist in a playoff (4-0).
+LINE = "It's one dependency, technically: by 3:07 p.m. it had brought 214 friends, two deprecated uncles, and a crypto miner named `utils-final-v2`."
 
 
 def main() -> None:
